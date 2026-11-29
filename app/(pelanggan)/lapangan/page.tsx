@@ -1,8 +1,8 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { ArrowLeft, MapPin } from "lucide-react";
-import { CourtCard } from "@/components/court-card";
-import { getCourts } from "@/lib/api";
+import { CourtCard } from "@/frontend/components/court-card";
+import { getCourts } from "@/frontend/demo/catalog";
 
 export default function LapanganPage() {
   return (

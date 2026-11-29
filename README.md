@@ -1,6 +1,6 @@
 # Beyond Futsal
 
-Website front end Next.js untuk booking lapangan futsal Beyond di Jombang, Jawa Timur.
+Website Next.js untuk Beyond Futsal di Ploso, Jombang, Jawa Timur.
 
 ## Menjalankan proyek
 
@@ -13,13 +13,13 @@ Buka `http://localhost:3000`.
 
 ## Struktur
 
-- `app/` - route pelanggan dan admin
-- `components/` - komponen antarmuka yang dipakai ulang
-- `data/mock.ts` - data contoh
-- `lib/api.ts` - fungsi akses data dummy
-- `types/` - tipe data TypeScript
+- `app/` — pintu masuk halaman dan API yang dikenali Next.js.
+- `frontend/` — komponen UI, tampilan admin, konten publik, dan alur pelanggan demo.
+- `backend/` — implementasi REST API, otorisasi admin, booking, dan akses Supabase server.
+- `shared/supabase/` — konfigurasi Supabase publik yang dipakai browser dan server.
+- `public/` — foto dan logo; `supabase/` — migrasi dan tes SQL.
 
-Semua proses booking, pembayaran, dan autentikasi masih berupa simulasi front end.
+Alur pelanggan di website masih simulasi. REST API `/api/v1` menyediakan jalur booking persisten, dan `/admin` memakai Supabase Auth bila dikonfigurasi. Pembayaran belum tersedia. Panduan konfigurasi ada di [dokumentasi proyek](./DOKUMENTASI_PROJECT_FUTSAL.md).
 
 Untuk mencoba akun pelanggan, buka `/login` dan pilih **Masuk dengan akun demo**. Halaman `/akun` menampilkan profil contoh dan tombol keluar. Status demo disimpan di tab browser, tanpa kredensial atau backend.
 

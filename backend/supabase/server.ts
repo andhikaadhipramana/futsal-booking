@@ -3,7 +3,7 @@ import "server-only";
 import { createServerClient } from "@supabase/ssr";
 import { createClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
-import { getSupabasePublicConfig } from "./public-env";
+import { getSupabasePublicConfig } from "@/shared/supabase/public-env";
 
 export function uncachedFetch(input: RequestInfo | URL, init?: RequestInit) {
   return fetch(input, { ...init, cache: "no-store", signal: init?.signal ?? AbortSignal.timeout(8000) });

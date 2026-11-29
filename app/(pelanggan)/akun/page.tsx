@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AccountPanel } from "@/components/account-panel";
+import { AccountPanel } from "@/frontend/components/account-panel";
 
 export const metadata: Metadata = {
   title: "Akun Saya | Beyond Futsal",

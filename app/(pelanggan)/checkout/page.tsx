@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DemoBookingPanel } from "@/components/demo-booking-panel";
+import { DemoBookingPanel } from "@/frontend/components/demo-booking-panel";
 
 export const metadata: Metadata = { title: "Tinjau Pesanan | Beyond Futsal" };
 

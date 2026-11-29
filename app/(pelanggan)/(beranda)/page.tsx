@@ -13,19 +13,19 @@ import {
   Trophy,
   Users,
 } from "lucide-react";
-import { CourtCard } from "@/components/court-card";
-import { BrandLogo } from "@/components/brand-logo";
-import { Button } from "@/components/ui/button";
-import { getCourts } from "@/lib/api";
-import { getPricingHourLabels } from "@/lib/pricing";
-import { formatRupiah } from "@/lib/utils";
+import { CourtCard } from "@/frontend/components/court-card";
+import { BrandLogo } from "@/frontend/components/brand-logo";
+import { Button } from "@/frontend/components/ui/button";
+import { getCourts } from "@/frontend/demo/catalog";
+import { getPricingHourLabels } from "@/frontend/lib/pricing";
+import { formatRupiah } from "@/frontend/lib/utils";
 import {
   mockBookingSteps,
   mockFacilities,
   mockOperatingHours,
-} from "@/data/mock";
-import { testimonials } from "@/data/testimonials";
-import { getVenueContactUrl, getVenueWhatsAppUrl, venue, venueAddressMapUrl } from "@/data/venue";
+} from "@/frontend/data/mock";
+import { testimonials } from "@/frontend/data/testimonials";
+import { getVenueContactUrl, getVenueWhatsAppUrl, venue, venueAddressMapUrl } from "@/frontend/data/venue";
 
 const facilityIcons = [Users, MapPin, Sparkles, ShieldCheck];
 

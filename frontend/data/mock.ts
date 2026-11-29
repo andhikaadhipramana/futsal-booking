@@ -1,4 +1,4 @@
-import type { Court } from "@/types";
+import type { Court } from "@/frontend/types";
 
 export const mockCourts: Court[] = [
   {

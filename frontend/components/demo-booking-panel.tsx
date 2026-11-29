@@ -4,11 +4,11 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { getCourtAvailability } from "@/lib/api";
-import { confirmDemoDraft, formatBookingDate, getSlotEndTime, matchesAvailableSlots, readDemoBookings } from "@/lib/demo-booking";
-import type { BookingDetails, BookingState } from "@/lib/demo-booking";
-import { formatRupiah } from "@/lib/utils";
+import { Button } from "@/frontend/components/ui/button";
+import { getCourtAvailability } from "@/frontend/demo/catalog";
+import { confirmDemoDraft, formatBookingDate, getSlotEndTime, matchesAvailableSlots, readDemoBookings } from "@/frontend/demo/demo-booking";
+import type { BookingDetails, BookingState } from "@/frontend/demo/demo-booking";
+import { formatRupiah } from "@/frontend/lib/utils";
 
 function BookingSummary({ booking }: { booking: BookingDetails }) {
   const start = booking.slots[0].time;

@@ -1,10 +1,10 @@
 import "server-only";
 
 import { createHash } from "node:crypto";
-import { createSupabasePublicServerClient } from "@/lib/supabase/server";
-import { createSupabaseServiceClient } from "@/lib/supabase/service";
-import { ApiError, badInput, notFound, unavailable } from "./http";
-import type { parseBooking } from "./validation";
+import { createSupabasePublicServerClient } from "@/backend/supabase/server";
+import { createSupabaseServiceClient } from "@/backend/supabase/service";
+import { ApiError, badInput, notFound, unavailable } from "@/backend/http";
+import type { parseBooking } from "@/backend/validation";
 
 export const bookingFields = "id, booking_code, court_id, booking_date, start_time, end_time, total_price, status, created_at, updated_at";
 export const courtFields = "id, name, description, price_normal, price_peak, opening_time, closing_time, is_active, created_at, updated_at";

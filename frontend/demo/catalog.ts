@@ -3,9 +3,9 @@ import {
   mockCourts,
   mockOperatingHours,
   mockPeakHours,
-} from "@/data/mock";
-import { hasVenueSlotStarted } from "@/lib/venue-time";
-import type { Court, TimeSlot } from "@/types";
+} from "@/frontend/data/mock";
+import { hasVenueSlotStarted } from "@/frontend/lib/venue-time";
+import type { Court, TimeSlot } from "@/frontend/types";
 
 const wait = (ms = 350) => new Promise((resolve) => setTimeout(resolve, ms));
 

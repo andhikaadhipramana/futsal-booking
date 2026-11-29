@@ -12,8 +12,8 @@ export const venue = {
     name: "SMK Diponegoro Ploso",
     mapsUrl: "https://maps.app.goo.gl/xijcZLxLHEfLsoHK9",
   },
-  whatsappNumber: "6282231104826",
-  whatsappDisplay: "+62 822-3110-4826",
+  whatsappNumber: "",
+  whatsappDisplay: "",
 };
 
 export const venueAddressMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue.address)}`;

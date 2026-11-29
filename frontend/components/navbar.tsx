@@ -4,9 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, User, X } from "lucide-react";
 import { useState } from "react";
-import { BrandLogo } from "@/components/brand-logo";
-import { useDemoAccount } from "@/lib/demo-account";
-import { cn } from "@/lib/utils";
+import { BrandLogo } from "@/frontend/components/brand-logo";
+import { useDemoAccount } from "@/frontend/demo/demo-account";
+import { cn } from "@/frontend/lib/utils";
 
 export function Navbar({ admin = false }: { admin?: boolean }) {
   const [open, setOpen] = useState(false);

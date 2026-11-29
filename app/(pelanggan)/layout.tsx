@@ -1,4 +1,4 @@
-import { Navbar } from "@/components/navbar";
+import { Navbar } from "@/frontend/components/navbar";
 
 export default function CustomerLayout({ children }: { children: React.ReactNode }) {
   return (

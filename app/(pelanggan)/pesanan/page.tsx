@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DemoBookingPanel } from "@/components/demo-booking-panel";
+import { DemoBookingPanel } from "@/frontend/components/demo-booking-panel";
 
 export const metadata: Metadata = { title: "Pesanan Saya | Beyond Futsal" };
 

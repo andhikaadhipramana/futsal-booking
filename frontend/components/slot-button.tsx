@@ -1,8 +1,8 @@
 "use client";
 
-import type { TimeSlot } from "@/types";
-import { getSlotEndTime } from "@/lib/demo-booking";
-import { cn, formatRupiah } from "@/lib/utils";
+import type { TimeSlot } from "@/frontend/types";
+import { getSlotEndTime } from "@/frontend/demo/demo-booking";
+import { cn, formatRupiah } from "@/frontend/lib/utils";
 
 export function SlotButton({
   slot,

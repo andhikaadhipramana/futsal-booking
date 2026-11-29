@@ -1,5 +1,5 @@
-import { ScheduleBooking } from "@/components/schedule-booking";
-import { getCourts } from "@/lib/api";
+import { ScheduleBooking } from "@/frontend/components/schedule-booking";
+import { getCourts } from "@/frontend/demo/catalog";
 
 export default async function JadwalPage({
   searchParams,

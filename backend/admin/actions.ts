@@ -1,10 +1,10 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { getAdminAccess } from "@/lib/backend/admin";
-import { isUuid, parseCourt } from "@/lib/backend/validation";
-import { createSupabaseSessionClient } from "@/lib/supabase/server";
-import { createSupabaseServiceClient } from "@/lib/supabase/service";
+import { getAdminAccess } from "@/backend/admin/access";
+import { isUuid, parseCourt } from "@/backend/validation";
+import { createSupabaseSessionClient } from "@/backend/supabase/server";
+import { createSupabaseServiceClient } from "@/backend/supabase/service";
 
 export async function signInAdmin(form: FormData) {
   const email = form.get("email");

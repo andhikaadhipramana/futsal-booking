@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CalendarDays, Trophy, Users } from "lucide-react";
-import type { Court } from "@/types";
-import { formatRupiah } from "@/lib/utils";
-import { Button } from "@/components/ui/button";
+import type { Court } from "@/frontend/types";
+import { formatRupiah } from "@/frontend/lib/utils";
+import { Button } from "@/frontend/components/ui/button";
 
 export function CourtCard({ court }: { court: Court }) {
   const detailHref = `/lapangan/${court.id}`;

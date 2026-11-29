@@ -1,4 +1,4 @@
-import { mockOperatingHours, mockPeakHours } from "@/data/mock";
+import { mockOperatingHours, mockPeakHours } from "@/frontend/data/mock";
 
 function formatHourRange(start: number, end: number) {
   const formatHour = (hour: number) => `${String(hour).padStart(2, "0")}.00`;

@@ -1,4 +1,4 @@
-import type { TimeSlot } from "@/types";
+import type { TimeSlot } from "@/frontend/types";
 
 export type BookingDetails = {
   courtId: string;

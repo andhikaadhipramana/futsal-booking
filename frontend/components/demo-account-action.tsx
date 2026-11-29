@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, LogOut } from "lucide-react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { setDemoAccount, useDemoAccount } from "@/lib/demo-account";
+import { Button } from "@/frontend/components/ui/button";
+import { setDemoAccount, useDemoAccount } from "@/frontend/demo/demo-account";
 
 export function DemoAccountAction({ mode }: { mode: "login" | "logout" }) {
   const active = useDemoAccount();

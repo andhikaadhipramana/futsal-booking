@@ -1,7 +1,7 @@
 import "server-only";
 
 import { createClient } from "@supabase/supabase-js";
-import { getSupabasePublicConfig } from "./public-env";
+import { getSupabasePublicConfig } from "@/shared/supabase/public-env";
 import { uncachedFetch } from "./server";
 
 export function createSupabaseServiceClient() {

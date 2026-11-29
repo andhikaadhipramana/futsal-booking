@@ -4,15 +4,15 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, CalendarDays, Clock3, Info, MapPin, MessageCircle, RotateCcw } from "lucide-react";
 import { toast } from "sonner";
-import { SlotButton } from "@/components/slot-button";
-import { Button } from "@/components/ui/button";
-import { getVenueWhatsAppUrl } from "@/data/venue";
-import { getCourtAvailability } from "@/lib/api";
-import { formatBookingDate, getRestorableSlotIds, getSlotEndTime, matchesAvailableSlots, readDemoBookings, saveDemoDraft } from "@/lib/demo-booking";
-import { getPricingHourLabels } from "@/lib/pricing";
-import { cn, formatRupiah } from "@/lib/utils";
-import { getVenueDate } from "@/lib/venue-time";
-import type { Court, TimeSlot } from "@/types";
+import { SlotButton } from "@/frontend/components/slot-button";
+import { Button } from "@/frontend/components/ui/button";
+import { getVenueWhatsAppUrl } from "@/frontend/data/venue";
+import { getCourtAvailability } from "@/frontend/demo/catalog";
+import { formatBookingDate, getRestorableSlotIds, getSlotEndTime, matchesAvailableSlots, readDemoBookings, saveDemoDraft } from "@/frontend/demo/demo-booking";
+import { getPricingHourLabels } from "@/frontend/lib/pricing";
+import { cn, formatRupiah } from "@/frontend/lib/utils";
+import { getVenueDate } from "@/frontend/lib/venue-time";
+import type { Court, TimeSlot } from "@/frontend/types";
 
 export function ScheduleBooking({
   courts,

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
-import { Toaster } from "@/components/ui/sonner";
-import { venue } from "@/data/venue";
+import { Toaster } from "@/frontend/components/ui/sonner";
+import { venue } from "@/frontend/data/venue";
 import "./globals.css";
 
 const geistSans = Geist({

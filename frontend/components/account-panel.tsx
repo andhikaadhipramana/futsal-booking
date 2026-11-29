@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { CalendarDays, User } from "lucide-react";
-import { DemoAccountAction } from "@/components/demo-account-action";
-import { Button } from "@/components/ui/button";
-import { useDemoAccount } from "@/lib/demo-account";
+import { DemoAccountAction } from "@/frontend/components/demo-account-action";
+import { Button } from "@/frontend/components/ui/button";
+import { useDemoAccount } from "@/frontend/demo/demo-account";
 
 export function AccountPanel() {
   const active = useDemoAccount();

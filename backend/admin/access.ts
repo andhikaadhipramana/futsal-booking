@@ -1,6 +1,6 @@
 import "server-only";
 
-import { createSupabaseSessionClient } from "@/lib/supabase/server";
+import { createSupabaseSessionClient } from "@/backend/supabase/server";
 
 export async function getAdminAccess(writable = false) {
   const supabase = await createSupabaseSessionClient(writable);

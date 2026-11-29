@@ -3,10 +3,10 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Check, Clock3, MapPin, Users } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { getCourtById, getCourts } from "@/lib/api";
-import { formatRupiah } from "@/lib/utils";
-import { getPricingHourLabels } from "@/lib/pricing";
+import { Button } from "@/frontend/components/ui/button";
+import { getCourtById, getCourts } from "@/frontend/demo/catalog";
+import { formatRupiah } from "@/frontend/lib/utils";
+import { getPricingHourLabels } from "@/frontend/lib/pricing";
 
 type CourtPageProps = {
   params: Promise<{ id: string }>;

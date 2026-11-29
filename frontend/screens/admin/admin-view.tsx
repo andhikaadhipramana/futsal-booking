@@ -1,9 +1,6 @@
-import { Suspense } from "react";
-import { connection } from "next/server";
 import { Button } from "@/frontend/components/ui/button";
 import { formatRupiah } from "@/frontend/lib/utils";
-import { getAdminAccess } from "@/backend/admin/access";
-import { bookingFields, courtFields } from "@/backend/bookings/service";
+import type { getAdminDashboardData } from "@/backend/admin/dashboard";
 import { saveCourt, signInAdmin, signOutAdmin } from "@/backend/admin/actions";
 
 const notices = {
@@ -38,15 +35,13 @@ function CourtForm({ court }: { court?: CourtFormData }) {
   );
 }
 
-type SearchParams = Promise<{ notice?: string | string[] }>;
+type AdminViewProps = Awaited<ReturnType<typeof getAdminDashboardData>>;
 
-async function AdminContent({ searchParams }: { searchParams: SearchParams }) {
-  await connection();
-  const access = await getAdminAccess();
-  if (access === "unavailable") return <p>Backend admin belum dikonfigurasi atau sedang tidak tersedia.</p>;
-  const { notice } = await searchParams;
+export function AdminView(props: AdminViewProps) {
+  if (props.status === "unavailable") return <p>Backend admin belum dikonfigurasi atau sedang tidak tersedia.</p>;
+  const { notice } = props;
   const message = typeof notice === "string" && Object.hasOwn(notices, notice) ? notices[notice as keyof typeof notices] : null;
-  if (access === "anonymous") return (
+  if (props.status === "anonymous") return (
     <form action={signInAdmin} className="grid max-w-sm gap-3 rounded-lg border bg-white p-4">
       {message && <p role="status">{message}</p>}
       <label className="grid gap-1">Email admin<input className={fieldClass} type="email" name="email" autoComplete="username" maxLength={320} required /></label>
@@ -54,12 +49,9 @@ async function AdminContent({ searchParams }: { searchParams: SearchParams }) {
       <Button type="submit">Masuk admin</Button>
     </form>
   );
-  if (access === "forbidden") return <><p>Akun ini tidak memiliki izin admin.</p><form action={signOutAdmin}><Button type="submit">Keluar</Button></form></>;
+  if (props.status === "forbidden") return <><p>Akun ini tidak memiliki izin admin.</p><form action={signOutAdmin}><Button type="submit">Keluar</Button></form></>;
 
-  const [courts, bookings] = await Promise.all([
-    access.supabase.from("courts").select(courtFields).order("name"),
-    access.supabase.from("bookings").select(bookingFields).order("created_at", { ascending: false }).limit(20),
-  ]);
+  const { courts, bookings } = props;
 
   return (
     <div className="grid gap-5">
@@ -88,14 +80,5 @@ async function AdminContent({ searchParams }: { searchParams: SearchParams }) {
         )}
       </section>
     </div>
-  );
-}
-
-export default function AdminPage({ searchParams }: { searchParams: SearchParams }) {
-  return (
-    <main className="mx-auto grid max-w-6xl gap-4 p-4">
-      <h1 className="text-2xl font-bold">Area admin</h1>
-      <Suspense fallback={<p>Memuat area admin…</p>}><AdminContent searchParams={searchParams} /></Suspense>
-    </main>
   );
 }

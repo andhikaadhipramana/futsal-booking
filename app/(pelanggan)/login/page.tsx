@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck, User } from "lucide-react";
-import { DemoAccountAction } from "@/components/demo-account-action";
+import { DemoAccountAction } from "@/frontend/components/demo-account-action";
 
 export const metadata: Metadata = {
   title: "Masuk | Beyond Futsal",
